@@ -1,5 +1,5 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1002%2Fwcms.70078-blue)](https://doi.org/10.1002/wcms.70078)
-[![DOI](https://zenodo.org/badge/136205837.svg)](https://zenodo.org/badge/latestdoi/136205837)
+[![DOI](https://zenodo.org/badge/136205837.svg)](https://doi.org/10.5281/zenodo.21469408)
 
 # RINRUS
 
