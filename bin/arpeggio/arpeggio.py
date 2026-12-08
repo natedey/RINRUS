@@ -292,7 +292,9 @@ def get_single_bond_neighbour(ob_atom):
 
     for bond in ob.OBAtomBondIter(ob_atom):
 
-        if not bond.IsSingle():
+        # DAW 2026-12-08: IsSingle no longer works, changed to newer openbabel function
+        #if not bond.IsSingle():
+        if not bond.GetBondOrder()==1:
             continue
 
         current_neighbour = bond.GetNbrAtom(ob_atom)
